@@ -2,7 +2,7 @@
 
 *Eesti keeles · [English](#english)*
 
-Sisutüübi [H5P.OrderWords](https://github.com/urmasv/H5P.OrderWords) („Paiguta sõnad“) redaktori abiteek. Ei ole iseseisvalt käivitatav (`runnable: 0`).
+Sisutüübi [H5P.OrderWords](https://github.com/urmasv/h5p-order-words) („Paiguta sõnad“) redaktori abiteek. Ei ole iseseisvalt käivitatav (`runnable: 0`).
 
 Teek põhineb H5P teegil [H5PEditor.ShowWhen](https://github.com/h5p/h5p-editor-show-when) (autor fnoks, MIT).
 
@@ -37,7 +37,7 @@ UrmasV
 
 *[Eesti keeles](#h5peditorplacewordsshowwhen) · English*
 
-Editor helper library for the content type [H5P.OrderWords](https://github.com/urmasv/H5P.OrderWords) ("Place Words"). It is not runnable on its own (`runnable: 0`).
+Editor helper library for the content type [H5P.OrderWords](https://github.com/urmasv/h5p-order-words) ("Place Words"). It is not runnable on its own (`runnable: 0`).
 
 Based on the H5P library [H5PEditor.ShowWhen](https://github.com/h5p/h5p-editor-show-when) (author fnoks, MIT).
 
